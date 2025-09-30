@@ -1,0 +1,19 @@
+Topics to cover
+
+1. Introduction to Docker
+2. Docker Architecture
+3. Installing Docker 
+4. Docker Images
+5. Docker containers
+6. Docker Networking
+7. Docker Volumes and Storage
+8. Docker Compose
+9. Docker Registry
+10. Mulit-stage Docker builds 
+11. Monitoring and Logging in Docker
+12. Orchestrating Docker with Kubernetes (Introduction)
+
+	## Projects:
+
+Project -  3 tier application with Docker Compose
+Project 2: Deploying a web application with Nginx and MySQL
